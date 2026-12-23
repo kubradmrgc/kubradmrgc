@@ -55,8 +55,10 @@ png(
   "live-banner.png",
   `<svg xmlns="http://www.w3.org/2000/svg" width="720" height="84" viewBox="0 0 720 84">
   <rect x="1.5" y="1.5" width="717" height="81" rx="16" fill="#0d1117" stroke="#a855f7" stroke-width="1.5"/>
-  <text x="28" y="34" font-family="${FONT}" font-size="11" font-weight="700" letter-spacing="2" fill="#c084fc">PORTFOLIO</text>
+  <text x="28" y="34" font-family="${FONT}" font-size="11" font-weight="700" letter-spacing="2" fill="#c084fc">${esc("PORTFOLIO \u00b7 EN / TR")}</text>
   <text x="28" y="60" font-family="${FONT}" font-size="20" font-weight="700" fill="#f0f6fc">${esc("kubradmrgc.github.io/portfolio  \u2192")}</text>
+  <text x="692" y="34" text-anchor="end" font-family="${FONT}" font-size="12" fill="#8b949e">${esc("10 projects \u00b7 live status \u00b7 page transitions")}</text>
+  <text x="692" y="60" text-anchor="end" font-family="${FONT}" font-size="12" font-weight="600" fill="#f9a8d4">${esc("Next.js 16 \u00b7 Tailwind 4 \u00b7 next-intl")}</text>
 </svg>`,
   720
 );
@@ -122,11 +124,31 @@ card("card-devasoft.png", {
 card("card-portfolio.png", {
   title: "Portfolio",
   tag: "Live site",
-  line1: "Personal engineering portfolio",
-  line2: "Selected work, experience and contact",
-  stack: "React \u00b7 TypeScript \u00b7 Vite \u00b7 Tailwind",
+  line1: "Bilingual pastel portfolio, 10 case studies",
+  line2: "GitHub Pages + Vercel from one codebase",
+  stack: "Next.js 16 \u00b7 TypeScript \u00b7 Tailwind 4 \u00b7 next-intl",
   accent: "#f9a8d4",
   dot: "#3178c6",
+});
+
+card("card-mevzuat.png", {
+  title: "Regulation Assistant",
+  tag: "RAG \u00b7 In progress",
+  line1: "Answers from university regulations",
+  line2: "Cites article and PDF page, refuses to guess",
+  stack: "FastAPI \u00b7 Qdrant \u00b7 BGE-M3 \u00b7 Ollama \u00b7 React",
+  accent: "#a5b4fc",
+  dot: "#3572A5",
+});
+
+card("card-bytehane.png", {
+  title: "ByteHane",
+  tag: "Join the channel",
+  line1: "3 tech stories + 4 quizzes every morning",
+  line2: "RSS \u2192 Gemini summaries \u2192 WhatsApp / Telegram",
+  stack: "Python \u00b7 Gemini API \u00b7 GitHub Actions",
+  accent: "#86efac",
+  dot: "#3572A5",
 });
 
 const badges = [
